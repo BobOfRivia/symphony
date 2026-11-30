@@ -34,6 +34,11 @@ help with the setup:
 > Set up Symphony for my repository based on
 > https://github.com/openai/symphony/blob/main/elixir/README.md
 
+### Beads integration in this fork
+
+Use a local Beads store to dispatch work and attach browser screenshots and a walkthrough recording
+when a static frontend issue returns for review. See the [Beads example](examples/beads/README.md).
+
 ---
 
 ## License

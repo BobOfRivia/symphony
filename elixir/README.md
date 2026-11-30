@@ -293,6 +293,10 @@ codex:
 - `gitlab_api` forwards raw GitLab REST requests with host-side auth and keeps configured tracker
   credentials and provider authentication aliases out of the Codex child.
 
+### Local Beads tracker
+
+The `beads` tracker uses the local `bd` CLI to discover ready issues and checks their dependencies before claiming them. The example workflow adds browser verification to the review handoff and keeps the evidence on the host. See the [launcher and workflow](../examples/beads/README.md).
+
 ## Web dashboard
 
 The observability UI now runs on a minimal Phoenix stack:

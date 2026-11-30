@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>班簿 · 门店排班</title><link rel="stylesheet" href="style.css">
+  <script defer src="roster.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="bar"><span class="logo" aria-hidden="true">班</span><strong>班簿</strong><span class="divider"></span><span>门店工作台</span></div></header>
+<main>
+  <div class="title"><h1>门店排班</h1><p>导入员工名册，为本次排班分配班次。</p></div>
+  <div class="grid">
+    <section class="import"><h2>导入名册</h2><form id="import">
+      <label for="csv">员工编号与姓名</label>
+      <p class="hint" id="format">每行一人，编号和姓名用英文逗号分隔。</p>
+      <textarea id="csv" aria-describedby="format" rows="9" spellcheck="false">A101,陈晨
+A102,周雨
+
+A103,吴桐
+A104,林晓</textarea>
+      <button class="primary">导入员工</button><p role="status" id="feedback"></p>
+    </form></section>
+    <section class="board"><div class="section-head"><h2>排班名册</h2><span id="count"></span></div>
+      <table><thead><tr><th scope="col">员工编号</th><th scope="col">姓名</th><th scope="col">班次</th></tr></thead><tbody></tbody></table>
+      <div id="empty"><span aria-hidden="true">▤</span><h3>尚未导入员工</h3><p>导入后，可在这里选择早班或晚班。</p></div>
+      <footer><span>班次保存在当前浏览器</span><button id="save" disabled>保存排班</button></footer>
+    </section>
+  </div>
+</main>
+</body>
+</html>

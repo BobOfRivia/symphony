@@ -1,0 +1,41 @@
+:root {font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;color:#183c38;background:#f5f6f0;font-synthesis:none}
+* {box-sizing:border-box}
+body {margin:0}
+header {background:#123e39;color:#f7faf2}
+.bar,main {max-width:1160px;margin:auto;padding:0 36px}
+.bar {height:67px;display:flex;align-items:center;gap:13px}
+.bar strong {font-size:21px;letter-spacing:.09em}
+.logo {background:#daecac;color:#19453d;width:32px;height:32px;display:grid;place-items:center;border-radius:7px;font-weight:800}
+.divider {height:18px;width:1px;background:#69847b;margin:0 4px}
+.bar span:last-child {color:#d2e0d9;font-size:14px}
+.title {padding:51px 0 27px}
+h1,h2,h3,p {margin:0}
+h1 {font-size:clamp(32px,4.5vw,48px);letter-spacing:-.04em;line-height:1.25}
+.title p {margin-top:10px;color:#536860}
+.grid {display:grid;grid-template-columns:minmax(250px, .8fr) minmax(340px,1.45fr);gap:22px;align-items:start}
+section {background:#fff;border:1px solid #d5dfd5;border-radius:13px;overflow:hidden}
+h2 {font-size:20px;letter-spacing:-.02em}
+.import,.section-head {padding:25px}
+form {margin-top:24px}
+label {font-weight:650;font-size:14px}
+.hint,#feedback,footer,#empty p {color:#52665f;font-size:13px;line-height:1.65}
+.hint {margin:5px 0 10px}
+textarea {display:block;width:100%;resize:vertical;min-height:120px;padding:14px;background:#fafbf6;border:1px solid #bdcbbf;border-radius:6px;color:#23423c;font:15px/1.55 ui-monospace,monospace}
+button,select {font:inherit;border-radius:6px}
+button {cursor:pointer;color:#fff;background:#204e44;border:0;padding:10px 18px;font-size:14px;font-weight:600}
+button:hover {background:#113b32}
+button:disabled {background:#e4eae4;color:#78887f;cursor:default}
+.primary {width:100%;margin-top:14px}
+#feedback:not(:empty) {margin-top:10px}
+.section-head,footer {display:flex;justify-content:space-between;align-items:center;gap:10px}
+#count {font-size:14px;color:#486658;font-variant-numeric:tabular-nums}
+table {width:100%;border-collapse:collapse;text-align:left}
+th {font-size:13px;color:#53685f;background:#f4f7ef}
+th,td {padding:12px clamp(8px,2vw,25px);border-top:1px solid #e3e9e0}
+td:first-child {font:14px ui-monospace,monospace}
+select {color:#244a3f;padding:5px 8px;border:1px solid #cedacf;background:white}
+#empty {text-align:center;padding:44px 12px 52px}
+#empty span {font-size:32px;color:#73957a}
+#empty h3 {font-size:16px;margin:6px 0}
+footer {background:#fafbf7;padding:16px 25px;border-top:1px solid #e3e9e0}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.bar,main{padding:0 16px}.title{padding:32px 0 20px}main{padding-bottom:24px}.import,.section-head{padding:20px}}
